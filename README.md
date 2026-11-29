@@ -12,14 +12,21 @@ Homework_OOP/
 │   └── products.json      # Файл с тестовыми данными (категории и продукты)
 ├── src/
 │   ├── __init__.py
+│   ├── base_product.py    # Абстрактный базовый класс BaseProduct
 │   ├── category.py        # Класс Category (категория товаров)
-│   ├── product.py         # Класс Product (описание товара)
+│   ├── lawn_grass.py      # Класс LawnGrass (трава газонная)
+│   ├── product.py         # Класс Product и миксин ProductMixin
+│   ├── smartphone.py      # Класс Smartphone (смартфон)
 │   └── utils.py           # Вспомогательные функции (чтение JSON, создание объектов)
 ├── tests/
 │   ├── __init__.py
 │   ├── conftest.py        # Фикстуры для тестов
+│   ├── test_base_product.py # Тесты для BaseProduct
 │   ├── test_category.py   # Тесты для класса Category
-│   └── test_product.py    # Тесты для класса Product
+│   ├── test_lawngrass.py  # Тесты для класса LawnGrass
+│   ├── test_product.py    # Тесты для класса Product
+│   ├── test_smartphone.py # Тесты для класса Smartphone
+│   └── test_utils.py      # Тесты для утилит
 ├── .gitignore
 ├── pyproject.toml         # Конфигурация проекта (Poetry)
 ├── README.md
