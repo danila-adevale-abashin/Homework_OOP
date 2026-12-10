@@ -5,6 +5,9 @@ class BaseProduct(ABC):
     """Абстрактный класс для всех продуктов"""
 
     def __init__(self, name: str, description: str, price: float, quantity: int):
+        if quantity == 0:
+            raise ValueError("Товар с нулевым количеством не может быть добавлен")
+
         self.name = name
         self.description = description
         self.__price = price
