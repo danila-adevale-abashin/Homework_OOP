@@ -1,12 +1,14 @@
 from abc import ABC, abstractmethod
 
+from src.exceptions import ZeroQuantityError
+
 
 class BaseProduct(ABC):
     """Абстрактный класс для всех продуктов"""
 
     def __init__(self, name: str, description: str, price: float, quantity: int):
         if quantity == 0:
-            raise ValueError("Товар с нулевым количеством не может быть добавлен")
+            raise ZeroQuantityError("Товар с нулевым количеством не может быть добавлен")
 
         self.name = name
         self.description = description

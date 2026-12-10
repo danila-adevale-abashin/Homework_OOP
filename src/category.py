@@ -32,7 +32,7 @@ class Category:
         total_quantity = sum(product.quantity for product in self.__products)
         return f"{self.name}, количество продуктов: {total_quantity} шт."
 
-    def average_price(self) -> float:
+    def middle_price(self) -> float:
         """Возвращает среднюю цену товаров в категории (или 0, если товаров нет)"""
         try:
             total_price = sum(product.price for product in self.__products)
