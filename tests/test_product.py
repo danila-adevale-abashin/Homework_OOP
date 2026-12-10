@@ -72,3 +72,11 @@ def test_product_add_different_types():
         p1 + s1
     with pytest.raises(TypeError):
         s1 + l1
+
+
+def test_product_mixin_print(capsys):
+    from src.product import Product
+
+    p = Product("A", "B", 100, 1)
+    captured = capsys.readouterr()
+    assert "Создан объект Product" in captured.out
