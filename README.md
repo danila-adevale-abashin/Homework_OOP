@@ -54,6 +54,10 @@ Homework_OOP/
     - `read_json(path)` — чтение данных из JSON-файла.
     - `create_category_from_json(data)` — преобразование словаря из JSON в объекты классов Category и Product.
 
+### Новое в этой версии (Homework 17.1)
+- **`BaseProduct.__init__`** — выбрасывает `ValueError` при попытке создать товар с нулевым количеством.
+- **`Category.middle_price()`** — возвращает среднюю цену товаров в категории (или 0, если товаров нет).
+
 ### Новое в этой версии (Homework 16.1)
 - **Классы-наследники `Product`**:
   - `Smartphone` — смартфон (атрибуты: `efficiency`, `model`, `memory`, `color`).

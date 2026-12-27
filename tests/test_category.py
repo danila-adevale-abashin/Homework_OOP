@@ -54,3 +54,16 @@ def test_add_product_invalid_type(first_category):
         first_category.add_product("not a product")
     with pytest.raises(TypeError):
         first_category.add_product(123)
+
+
+def test_middle_price(first_category):
+    # В first_category два продукта с ценами 34999 и 24999
+    # Среднее = (34999 + 24999) / 2 = 29999
+    assert first_category.middle_price() == 29999
+
+
+def test_middle_price_empty():
+    from src.category import Category
+
+    empty_cat = Category("Пустая", "Описание")
+    assert empty_cat.middle_price() == 0
